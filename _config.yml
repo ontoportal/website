@@ -3,7 +3,7 @@
 
 title: OntoPortal
 url: "https://ontoportal.org"
-virtual_appliance_url: "https://ontoportal.github.io/documentation/administration/steps/getting_started"
+install_url: "https://ontoportal.github.io/documentation/administration-guide/general/installation_methods"
 demo_url: "https://demo.ontoportal.org"
 baseurl: ''
 google_analytics_id: G-K28QEN0HVL
