@@ -193,22 +193,25 @@ permalink: /onboarding/
 
   <label for="ob-portal">OntoPortal instance / portal <span style="color:#c0392b">*</span></label>
   <div class="ob-hint">The portal(s) you are associated with. Hold <kbd>Ctrl</kbd> / <kbd>⌘</kbd> to select multiple.</div>
-  <select id="ob-portal" name="portal" multiple size="8" required onchange="obToggleOther(this)" style="max-width:520px;width:100%;padding:4px 6px;border:1px solid #c8d4e4;border-radius:4px;font-size:.95em;color:#2a3a50;background:#fff;">
+  <select id="ob-portal" name="portal" multiple size="10" required onchange="obToggleOther(this)" style="max-width:520px;width:100%;padding:4px 6px;border:1px solid #c8d4e4;border-radius:4px;font-size:.95em;color:#2a3a50;background:#fff;">
     <option>AgroPortal</option>
     <option>BiodivPortal</option>
     <option>BioPortal</option>
     <option>CHPortal</option>
     <option>EarthPortal</option>
     <option>EcoPortal</option>
+    <option>ExpoPortal</option>
     <option>HSPortal</option>
-    <option>IndustryPortal</option>
     <option>LovPortal</option>
     <option>MatPortal</option>
     <option>MedPortal</option>
     <option>OntoPortal-Astro</option>
+    <option>OntoPortal-EDS</option>
     <option>SIFR BioPortal</option>
     <option>SocioPortal</option>
     <option>TechnoPortal</option>
+    <option>TermPortal</option>
+    <option>VodanaPortal</option>
     <option value="Other">Other / New portal</option>
   </select>
   <div class="ob-other-field" id="ob-other-div">
@@ -236,11 +239,12 @@ permalink: /onboarding/
   <label>Requested mailing list registration</label>
   <div class="ob-hint">You will receive a confirmation email once added.</div>
   <div class="ob-checks">
-    <label><input type="checkbox" name="mailing_lists" value="Management"> Management list<br>
-      <small style="color:#8898aa;margin-left:22px;">ontoportal-alliance@lists.stanford.edu</small></label>
-    <label><input type="checkbox" name="mailing_lists" value="Developers"> Developers list<br>
-      <small style="color:#8898aa;margin-left:22px;">ontoportal-dev@lists.stanford.edu</small></label>
-    <label><input type="checkbox" name="mailing_lists" value="Support"> Support list</label>
+    <label><input type="checkbox" name="mailing_lists" value="Management"> Management<br>
+      <small style="color:#8898aa;margin-left:22px;">ontoportal-management@googlegroups.com</small></label>
+    <label><input type="checkbox" name="mailing_lists" value="Developers"> Developers<br>
+      <small style="color:#8898aa;margin-left:22px;">ontoportal-developers@googlegroups.com</small></label>
+    <label><input type="checkbox" name="mailing_lists" value="Federation"> Federation<br>
+      <small style="color:#8898aa;margin-left:22px;">ontoportal-federation@googlegroups.com</small></label>
   </div>
 
   <button type="submit" class="ob-submit" id="ob-submit-btn">Submit registration</button>
@@ -268,7 +272,7 @@ permalink: /onboarding/
     </div>
   </a>
 
-  <a href="https://ontoportalalliance.slack.com/" target="_blank" class="ob-resource-link">
+  <a href="mailto:alex.skrenchuk@stanford.edu?subject=Request%20to%20join%20OntoPortal%20Alliance%20Slack" class="ob-resource-link">
     <!-- Slack icon -->
     <svg viewBox="0 0 124 124" xmlns="http://www.w3.org/2000/svg">
       <path d="M26.1 77.5a12.6 12.6 0 0 1-12.6 12.6A12.6 12.6 0 0 1 .9 77.5a12.6 12.6 0 0 1 12.6-12.6H26.1zm6.3 0a12.6 12.6 0 0 1 12.6-12.6 12.6 12.6 0 0 1 12.6 12.6v31.4a12.6 12.6 0 0 1-12.6 12.6 12.6 12.6 0 0 1-12.6-12.6z" fill="#e01e5a"/>
@@ -282,7 +286,7 @@ permalink: /onboarding/
     </div>
   </a>
 
-  <a href="https://mailman.stanford.edu/mailman/listinfo/ontoportal-alliance" target="_blank" class="ob-resource-link">
+  <a href="https://groups.google.com/g/ontoportal-management" target="_blank" class="ob-resource-link">
     <!-- Envelope icon -->
     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="2" y="4" width="20" height="16" rx="2" stroke="#1a6aaa" stroke-width="1.8" fill="#e8f0fa"/>
@@ -290,11 +294,11 @@ permalink: /onboarding/
     </svg>
     <div class="ob-res-text">
       <strong>Management mailing list</strong>
-      <span>ontoportal-alliance@lists.stanford.edu</span>
+      <span>ontoportal-management@googlegroups.com</span>
     </div>
   </a>
 
-  <a href="https://mailman.stanford.edu/mailman/listinfo/ontoportal-dev" target="_blank" class="ob-resource-link">
+  <a href="https://groups.google.com/g/ontoportal-developers" target="_blank" class="ob-resource-link">
     <!-- Envelope + code icon -->
     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="2" y="4" width="20" height="16" rx="2" stroke="#009574" stroke-width="1.8" fill="#e6f7f4"/>
@@ -303,7 +307,24 @@ permalink: /onboarding/
     </svg>
     <div class="ob-res-text">
       <strong>Developers mailing list</strong>
-      <span>ontoportal-dev@lists.stanford.edu</span>
+      <span>ontoportal-developers@googlegroups.com</span>
+    </div>
+  </a>
+
+  <a href="https://groups.google.com/g/ontoportal-federation" target="_blank" class="ob-resource-link">
+    <!-- Envelope + network icon -->
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="4" width="20" height="16" rx="2" stroke="#7B5EA7" stroke-width="1.8" fill="#f3eeff"/>
+      <path d="M2 7l10 7 10-7" stroke="#7B5EA7" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="8" cy="15" r="1.5" fill="#7B5EA7"/>
+      <circle cx="12" cy="12.5" r="1.5" fill="#7B5EA7"/>
+      <circle cx="16" cy="15" r="1.5" fill="#7B5EA7"/>
+      <line x1="8" y1="15" x2="12" y2="12.5" stroke="#7B5EA7" stroke-width="1"/>
+      <line x1="12" y1="12.5" x2="16" y2="15" stroke="#7B5EA7" stroke-width="1"/>
+    </svg>
+    <div class="ob-res-text">
+      <strong>Federation mailing list</strong>
+      <span>ontoportal-federation@googlegroups.com</span>
     </div>
   </a>
 
