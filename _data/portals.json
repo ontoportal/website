@@ -166,5 +166,12 @@
     "description": "The home of ontologies and semantic artefacts in Heritage Science.",
     "status": "coming",
     "federation": false
+  },
+  {
+    "acronym": "OntoPortal-EDS",
+    "name": "OntoPortal-EDS",
+    "description": "The UK Environmental Data Service (EDS) OntoPortal.",
+    "status": "coming",
+    "federation": false
   }
 ]
