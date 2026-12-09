@@ -96,7 +96,7 @@ description: A technical and collaborative framework for federated Semantic Arte
 <p class="subtext editable">Other Alliance members have already expressed interest in joining — including portals in the domains of biomedicine, cultural heritage, social sciences, and astronomy.</p>
 
 <div style="text-align: center; margin: 2em 0;">
-  <a href="https://ontoportal.github.io/documentation/administration/federation/" target="_blank" class="button">
+  <a href="https://ontoportal.github.io/documentation/user-guide/federation" target="_blank" class="button">
     Technical documentation →
   </a>
   &nbsp;&nbsp;

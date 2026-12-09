@@ -21,7 +21,7 @@ description: Dedicated to promoting semantic services.
 	<img src="{{ site.baseurl }}/images/ontoportal-alliance-map-light.png" alt="The OntoPortal Alliance map" />
 </div>
 
-<p class="subtext editable"> Many researchers use services of the <strong>OntoPortal virtual appliance</strong> in dozens of local installations with content and capabilities tailored to their own research needs. Several teams also use OntoPortal to host public <strong>semantic artefact catalogues</strong> and are banding together to advance development and community support for this <strong>key semantic tool</strong>. </p>
+<p class="subtext editable"> Many researchers use <strong>OntoPortal</strong> in dozens of local installations with content and capabilities tailored to their own research needs. Several teams also use OntoPortal to host public <strong>semantic artefact catalogues</strong> and are banding together to advance development and community support for this <strong>key semantic tool</strong>. </p>
 
 ## Our <strong>motivation</strong>
 
@@ -42,7 +42,7 @@ description: Dedicated to promoting semantic services.
 <p class="subtext editable"> The Alliance is committed to be an <strong>open community</strong>. <br>
  By setting up a common repository on GitHub for the OntoPortal <strong>open source software</strong>, and by creating other shared resources for technical and strategic collaboration, the community can contribute to OntoPortal’s development, dissemination, and documentation. Together the Alliance plans the software’s improvements, adoption strategies, and <strong>long term growth and sustainability</strong>. </p>
 
-<p class="subtext editable"> The code packaged and running within the appliance is available on the OntoPortal GitHub and licensed <strong>BSD-2</strong>, so every administrator or developer can easily get the relevant branches or forks and redeploy the code in the appliance. We strongly encourage Alliance partners (and other open-source contributors) to fork the OntoPortal GitHub repositories to enable traceability and collaborative contributions via their <strong>pull requests</strong>. </p>
+<p class="subtext editable"> The OntoPortal code is available on GitHub and licensed <strong>BSD-2</strong>, so every administrator or developer can easily get the relevant branches or forks and deploy it in their own installation. We strongly encourage Alliance partners (and other open-source contributors) to fork the OntoPortal GitHub repositories to enable traceability and collaborative contributions via their <strong>pull requests</strong>. </p>
 
 <p class="subtext editable"> Besides code sharing, we use GitHub for issues, discussions, decision-making and overall project management. </p>
 

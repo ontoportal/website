@@ -146,8 +146,9 @@
     "acronym": "TermPortal",
     "name": "TermPortal",
     "link": "https://portal.proyectoteresia.org/metabuscador",
+    "api_url": "https://portal.proyectoteresia.org/metabuscador/api/",
     "logo": "/images/alliance_member_logos/termportal.png",
-    "color": "#ffffff",
+    "color": "#234979",
     "description": "TeresIA terminology portal with OntoLex-Lemon support, developed by UPM and librAIry",
     "status": "production",
     "federation": false
@@ -163,6 +164,13 @@
     "acronym": "HSPortal",
     "name": "HSPortal",
     "description": "The home of ontologies and semantic artefacts in Heritage Science.",
+    "status": "coming",
+    "federation": false
+  },
+  {
+    "acronym": "OntoPortal-EDS",
+    "name": "OntoPortal-EDS",
+    "description": "The UK Environmental Data Service (EDS) OntoPortal.",
     "status": "coming",
     "federation": false
   }
