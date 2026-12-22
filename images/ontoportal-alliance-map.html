@@ -32,12 +32,12 @@ const PORTALS = [
   {name:"CHPortal",        lines:["CHPortal"],            domain:"Cultural Heritage",      org:"ECHOES",           color:"#EFAF3B",status:"production",fed:false,angle:252, r:375,nr:54},
   {name:"SocioPortal",     lines:["Socio","Portal"],      domain:"Social Sciences",        org:"CESSDA",           color:"#5a2574",status:"production",fed:false,angle:270, r:375,nr:54},
   // Retired — mid ring
-  {name:"SIFR BioPortal", lines:["SIFR","BioPortal"],     domain:"French Biomedicine",     org:"LIRMM · INRIA",    color:"#74a9cb",status:"retired",   fed:false,angle:298, r:325,nr:52},
-  {name:"IndustryPortal", lines:["Industry","Portal"],    domain:"Industry",               org:"ENIT",             color:"#4040a0",status:"retired",   fed:false,angle:318, r:325,nr:52},
+  {name:"SIFR BioPortal", lines:["SIFR","BioPortal"],     domain:"French Biomedicine",     org:"LIRMM · INRIA",    color:"#74a9cb",status:"retired",   fed:false,angle:292, r:325,nr:52},
+  {name:"IndustryPortal", lines:["Industry","Portal"],    domain:"Industry",               org:"ENIT",             color:"#4040a0",status:"retired",   fed:false,angle:311, r:325,nr:52},
   // Coming — mid-outer ring
-  {name:"HSPortal",        lines:["HSPortal"],            domain:"Heritage Science",       org:"E-RHIS",           color:"#556080",status:"coming",    fed:false,angle:333, r:350,nr:46},
-  {name:"LovPortal",       lines:["LovPortal"],           domain:"Web Vocabularies",       org:"",                 color:"#556080",status:"coming",    fed:false,angle:347, r:350,nr:46},
-  {name:"OntoPortal EDS",  lines:["OntoPortal","EDS"],    domain:"Environmental Data",     org:"UKCEH · EDS",      color:"#2e7d6e",status:"coming",    fed:false,angle:1,   r:350,nr:46},
+  {name:"HSPortal",        lines:["HSPortal"],            domain:"Heritage Science",       org:"E-RHIS",           color:"#556080",status:"coming",    fed:false,angle:327, r:350,nr:46},
+  {name:"LovPortal",       lines:["LovPortal"],           domain:"Web Vocabularies",       org:"",                 color:"#556080",status:"coming",    fed:false,angle:341, r:350,nr:46},
+  {name:"OntoPortal EDS",  lines:["OntoPortal","EDS"],    domain:"Environment",            org:"UKCEH",            color:"#2e7d6e",status:"coming",    fed:false,angle:355,   r:350,nr:46},
 ];
 
 // Theme: light by default, dark with ?theme=dark
@@ -146,7 +146,7 @@ function drawHub(ctx){
   ctx.font='700 15px Syne,sans-serif';ctx.fillText('OntoPortal',CX,CY-14);
   ctx.font='700 13px Syne,sans-serif';ctx.fillText('Alliance',CX,CY+2);
   ctx.font='400 10px DM Sans,sans-serif';ctx.fillStyle='rgba(255,255,255,0.6)';
-  ctx.fillText('16 portals',CX,CY+18);
+  ctx.fillText('17 portals',CX,CY+18);
 }
 
 function drawNode(ctx,p,x,y){
@@ -247,7 +247,7 @@ function drawTitle(ctx){
   ctx.font='400 12px DM Sans,sans-serif';ctx.fillStyle=T.subtitle;
   ctx.fillText('Semantic Artefact Catalogue Ecosystem',34,58);
   ctx.font='400 11px DM Sans,sans-serif';ctx.fillStyle=T.date;
-  ctx.fillText('November 2026',34,76);
+  ctx.fillText('December 2026',34,76);
   ctx.restore();
 }
 
