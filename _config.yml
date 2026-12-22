@@ -4,7 +4,6 @@
 title: OntoPortal
 url: "https://ontoportal.org"
 install_url: "https://ontoportal.github.io/documentation/administration-guide/general/installation_methods"
-demo_url: "https://demo.ontoportal.org"
 baseurl: ''
 google_analytics_id: G-K28QEN0HVL
 google_maps_javascript_api_key:
